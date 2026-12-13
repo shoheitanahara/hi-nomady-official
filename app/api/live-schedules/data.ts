@@ -1373,6 +1373,48 @@ DOOR:	未定
     image: '/images/2026-12-09.png',
   },
   {
+    title: 'BLAST JAMS!! ALL MIX SPECIAL @下北沢BASEMENTBAR & THREE',
+    description: `
+      2026.12.26 sat
+      下北沢BASEMENTBAR & THREE
+      OPEN / START 18:30
+      ADV / DOOR ¥3,000 + 1D
+
+      LIVE
+      Souta and the Blitz Attack Boys
+      Bobby's bar
+      Hi-NOMADY
+      マイティマウンテンズ
+      The Memphis Bell
+      フーテン族
+      bocca
+      The Rolling Papers
+      QUINCANPOIX
+      すてばち
+      有刺鉄線
+      Rojo
+      Glimpse Group
+      ジェニジェニ
+      The Boing
+      アハ体験
+      はたはた
+
+      DJ
+      Yutaro
+      GaMoN
+      Karin
+      TOSHIO SASAI
+      ヤスナガ☆シュウヘイ
+      Shinyah
+      BLASTJAMS!! crew
+
+      Food
+      brother
+    `,
+    date: '2026-12-26',
+    image: '/images/2026-12-26.jpg',
+  },
+  {
     title: 'CRACKS PRESENTS PSYCHOHOLIC REVOLT 2026 @新宿LOFT',
     description: `
       2026.12.29 tue
