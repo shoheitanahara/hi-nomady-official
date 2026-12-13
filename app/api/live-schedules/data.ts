@@ -1472,7 +1472,8 @@ DOOR:	未定
       TEL: 03-5272-0382
     `,
     date: '2026-12-29',
-    image: '/images/2026-12-29.png',
+    image: '/images/2026-12-29-flyer.jpg',
+    images: ['/images/2026-12-29.png'],
   },
   {
     title: 'PSYCLONE BOOGIE',
